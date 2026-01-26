@@ -44,13 +44,13 @@
             </a>
             <ul class="nav nav-treeview">
               <li class="nav-item">
-                <a href="#" class="nav-link active">
+                <a href=<?= base_url("ortu") ?> class="nav-link active">
                   <i class="far fa-circle nav-icon"></i>
                   <p>Orang Tua</p>
                 </a>
               </li>
               <li class="nav-item">
-                <a href="#" class="nav-link active">
+                <a href=<?= base_url("anak") ?> class="nav-link active">
                   <i class="far fa-circle nav-icon"></i>
                   <p>Anak</p>
                 </a>
@@ -63,7 +63,7 @@
               </li>
             </ul>
           </li>
-          <li class="nav-item menu">
+          <li class="nav-item menu-close">
             <a href="#" class="nav-link active">
               <i class="nav-icon fas fa-tachometer-alt"></i>
               <p>
@@ -73,13 +73,13 @@
             </a>
             <ul class="nav nav-treeview">
               <li class="nav-item">
-                <a href="#" class="nav-link active">
+                <a href="<?= base_url('kunjungan') ?>" class="nav-link active">
                   <i class="far fa-circle nav-icon"></i>
                   <p>KUNJUNGAN</p>
                 </a>
               </li>
               <li class="nav-item">
-                <a href="#" class="nav-link active">
+                <a href="<?= base_url('pengukuran') ?>" class="nav-link active">
                   <i class="far fa-circle nav-icon"></i>
                   <p>PENGUKURAN</p>
                 </a>
@@ -96,13 +96,13 @@
             </a>
             <ul class="nav nav-treeview">
               <li class="nav-item">
-                <a href="#" class="nav-link active">
+                <a href="<?= base_url('laporan/kunjungan') ?>" class="nav-link active">
                   <i class="far fa-circle nav-icon"></i>
                   <p>LAPORAN KUNJUNGAN</p>
                 </a>
               </li>
               <li class="nav-item">
-                <a href="#" class="nav-link active">
+                <a href="<?= base_url('laporan/pengukuran') ?>" class="nav-link active">
                   <i class="far fa-circle nav-icon"></i>
                   <p>LAPORAN PENGUKURAN</p>
                 </a>
